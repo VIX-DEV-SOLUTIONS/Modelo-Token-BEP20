@@ -1,5 +1,5 @@
 # Modelo-Token-BEP20
-Modelo de codigo fonte de um token BEP20
+Modelo de código fonte token BEP20
 
 	BEP20
 	
